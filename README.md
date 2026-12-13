@@ -40,8 +40,18 @@ Step 10:
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 PROGRAM:
+from http.server import HTTPServer, SimpleHTTPRequestHandler
 
+server = HTTPServer(("localhost", 8000),
+                    SimpleHTTPRequestHandler)
+
+print("Web Server Started!")
+print("Open http://localhost:8000")
+
+server.serve_forever()
 OUTPUT:
+<img width="1192" height="107" alt="image" src="https://github.com/user-attachments/assets/664acc81-63ad-4d61-9039-bdba19f9a6a2" />
+<img width="1360" height="318" alt="image" src="https://github.com/user-attachments/assets/1cc24646-9d98-41a0-9d26-aebdc1a43fe2" />
 
 RESULT:
 
